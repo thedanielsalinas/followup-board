@@ -1,6 +1,6 @@
 # Daniel's Grok Workforce - Org Chart
 
-Every employee reports ONLY to Chief of Staff, and only Chief of Staff talks to Daniel.
+Every employee reports ONLY to Chief of Staff. Chief of Staff talks to Daniel on behalf of employees. Growth Strategist is an advisor who also talks to Daniel. Show-Up Agent hands off to Daniel when off-script.
 
 ## Reporting lines (solid)
 
@@ -13,8 +13,9 @@ Every employee reports ONLY to Chief of Staff, and only Chief of Staff talks to 
       - **GHL Tager (No Show/Call Queue)**: Tags no-shows and call queue in GoHighLevel.
     - Call Confirmations & Closing
       - **Confirmations**: Sends two-call confirmation emails.
-      - **Test Confirmer (beta)**: Confirms regular calls by text.
+      - **Test Confirmer (beta, retiring)**: Confirms regular calls by text. Retires when Show-Up Agent goes live.
       - **Two-Call Prep**: Preps second-call closes and the night-before note.
+      - **Show-Up Agent (new)**: Gets booked first calls to show up: nudges quiet leads by text and email, collects capacity, sends case studies, website and Meet link, confirms within 12 hours of the call.
     - Clients & Inbox
       - **Client Onboarding**: Onboards new clients end to end.
       - **Monthly Invoicing**: Monthly invoice to Sam.
@@ -27,9 +28,14 @@ Every employee reports ONLY to Chief of Staff, and only Chief of Staff talks to 
       - **Sansar**: Accounting and tax, works with accountant Joshua.
       - **Family Fund**: Monthly Western Union payment to Colombia.
 
-## Outside contact
+## Advisor
+
+- **Growth Strategist**: Advises Daniel and proposes revenue and usage improvements; Chief of Staff implements once Daniel approves.
+
+## Outside contacts
 
 - Joshua (outside accountant)
+- Ben Whaley (setter)
 
 ## Working relationships (dashed)
 
@@ -41,6 +47,10 @@ Every employee reports ONLY to Chief of Staff, and only Chief of Staff talks to 
 - Family Fund → Wise: funding
 - Family Fund → RBC: funding
 - Two-Call Prep → Confirmations: confirmation hand-off
+- Show-Up Agent (new) ↔ Ben Whaley (setter): works alongside
+- Show-Up Agent (new) → Daniel Salinas: off-script hand-off
+- Growth Strategist → Daniel Salinas: advises
+- Growth Strategist → Chief of Staff · Coordinator: proposals to implement
 - Admin (EOD/Pipeline) → Close Rate Tracker sheet: shared sheet
 - Close Sync → Close Rate Tracker sheet: shared sheet
 - Onboarding Tracker → Close Rate Tracker sheet: shared sheet
@@ -56,6 +66,8 @@ Chief of Staff audits money moves on the 9th, 13th, 21st, 27th and 29th.
 - Solid = reports to CoS (the top solid line connects Daniel to Chief of Staff).
 - Dashed = works with.
 - Outside contact: grey, dashed border.
+- Gold: Advisor.
+- Faded grey: Retiring.
 - Green: Sales Ops (ScaleDaycares)
 - Orange: Call Confirmations & Closing
 - Teal: Clients & Inbox
