@@ -1,0 +1,143 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>Daniel&#x27;s Grok Workforce - Org Chart</title><style>*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none}body{font:18px/1.45 -apple-system,system-ui,Segoe UI,Roboto,sans-serif;background:#eceef2;color:#1d1f23;-webkit-user-select:none;user-select:none}
+#vp{position:fixed;inset:0;overflow:hidden;touch-action:none;cursor:grab;background-color:#eceef2;background-image:radial-gradient(#c5c9d1 1.2px,transparent 1.2px);background-size:24px 24px}#vp.drag{cursor:grabbing}
+#board{position:absolute;left:0;top:0;transform-origin:0 0;display:flex;align-items:flex-start;gap:60px;padding:0;flex-wrap:wrap;width:3820px}#root{position:absolute;left:0;top:0;transform-origin:0 0;padding:60px;display:flex;flex-direction:column;gap:50px;width:max-content}#board.inner{position:static;transform:none}.sA{order:1}.sC{order:2}.sF{order:3}.sB{order:4}.sD{order:5}.sE{order:6}
+header{width:420px;flex:none}h1{font-size:34px;margin:0 0 10px}
+section{flex:none;background:#fff;border-radius:16px;padding:24px;box-shadow:0 2px 8px #0002}h2{margin:0 0 14px;font-size:26px}h3{font-size:17px;color:#555;margin:18px 0 10px;text-transform:uppercase;letter-spacing:.04em}
+.sA{width:760px}.sC,.sF{width:520px}.sD{width:1500px}.sE{width:900px}.sB{width:max-content}.sF h2::after{content:" (Branch 1)"}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.sC .grid,.sF .grid{grid-template-columns:1fr}.flow{display:flex;flex-wrap:nowrap;align-items:center;gap:10px}
+.box{padding:16px;border-radius:12px;border:2px solid #ccd;background:#fafbff}.entry{border-color:#f9a825;background:#fff8e1}.src{background:#eef3f8;border-color:#90a4ae}.pipe{background:#e8f5e9;border-color:#43a047;font-weight:600}
+.exit{background:#fce4ec;border-color:#c2185b}.rule{background:#e3f2fd;border-color:#1e88e5}.step{background:#f1f8e9;border-color:#7cb342;flex:1 1 0}.note{background:#fffde7;border-color:#fbc02d;margin-top:14px}
+.cold{background:#9e9e9e;color:#fff;border-color:#757575;font-weight:700}.sticky{background:#fff59d;border-color:#f9a825;transform:rotate(-1deg)}
+.banner{color:#fff;font-weight:700;padding:10px 16px;border-radius:10px;margin:18px 0 12px;display:inline-block}.email{flex:none;width:230px;min-height:190px;border:3px solid;border-radius:12px;padding:12px;display:flex;flex-direction:column;background:#fff}
+.email .t{font-weight:700;font-size:16px}.blank{flex:1;margin-top:10px;border:2px dashed #ccc;border-radius:8px;color:#aaa;font-size:14px;display:flex;align-items:center;justify-content:center}
+.arr{flex:none;font-size:30px;color:#666;text-align:center;line-height:1;min-width:56px}.arr span{display:block;font-size:13px;font-weight:600}.g{font-style:normal}.g::after{content:"→"}.between{color:#666;font-weight:600;margin:12px 4px}
+.dashed{background:#f2f2f2;border:3px dashed #9e9e9e;box-shadow:none}.text{border-style:dashed;background:#fafafa;color:#777;width:220px;flex:none}.muted{color:#666}
+.hub{width:1500px;align-self:center;text-align:center;background:#fff}.hubnode{display:inline-block;background:#263238;color:#fff;font-size:32px;font-weight:800;padding:18px 40px;border-radius:40px}.fan{width:100%;height:90px;display:block}.fanrow{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}.bt{border:4px solid;border-radius:14px;padding:14px;background:#fafbff;font-size:20px}.bt span{font-size:15px;color:#555}
+.lane{border-radius:22px;padding:30px;border:5px solid}.l1{border-color:#2e7d32;background:#2e7d3210}.l2{border-color:#e65100;background:#e6510010}.l3{border:5px dashed #9e9e9e;background:#f5f5f5}.lanehd{display:inline-block;color:#fff;font-size:30px;font-weight:800;padding:12px 26px;border-radius:14px;margin-bottom:26px}
+.b2>*{flex:none}.b2e{width:300px;border-color:#e65100;background:#fff3e0}.b2e h3{margin:0 0 6px}.pre{background:#fff;border-radius:16px;padding:6px 18px 18px;box-shadow:0 2px 8px #0002}.meet{background:#e65100;color:#fff;border-color:#bf360c;font-size:22px;font-weight:800;width:230px;text-align:center}
+.exits{display:flex;flex-direction:column;gap:12px;width:420px}.ex{padding:14px;border-radius:12px;border:3px solid;background:#fff}.ex.closed{border-color:#c2185b;background:#fce4ec}.ex.b1{border-color:#2e7d32;background:#e8f5e9}.ex.loop{border-color:#e65100;background:#fff3e0}.q2{width:520px;margin-left:40px;grid-template-columns:1fr}
+.l3c{border-color:#00838f;background:#00838f10}.m3{background:#00838f;border-color:#006064}.cp{background:#fff;border-radius:16px;padding:6px 18px 18px;box-shadow:0 2px 8px #0002;width:360px}.cp .t{font-weight:800;font-size:20px;color:#00838f;margin-bottom:10px}.cp .flow{gap:10px}.tch{flex:1;border:3px solid #00838f;border-radius:10px;padding:10px;text-align:center;font-weight:600}.tch.sms{border-style:dashed;color:#777}.noack{margin-top:10px;font-size:14px;background:#fff3e0;border:2px solid #ffb74d;border-radius:8px;padding:8px}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.legend i{font-style:normal;padding:4px 10px;border-radius:8px;border:2px solid;font-size:14px}
+#tools{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));display:flex;gap:8px;z-index:5}#tools button{font:600 18px system-ui;min-width:48px;height:48px;border-radius:12px;border:1px solid #bbb;background:#fff;box-shadow:0 2px 6px #0003}
+#pt{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:5;max-width:min(700px,calc(100vw - 200px));max-height:70vh;overflow:auto;background:#fff;border-radius:12px;padding:8px 12px;box-shadow:0 2px 6px #0003;font-size:14px;-webkit-user-select:text;user-select:text}
+#root{width:var(--w);height:var(--h);padding:0;display:block}
+#vp{font-size:21px}
+.abs{position:absolute;z-index:2}
+.dept{z-index:0;border:5px solid;border-radius:22px}
+.depthead{position:absolute;left:28px;right:28px;top:25px;height:66px;background:var(--c);color:#fff;border-radius:14px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:27px;font-weight:800;line-height:1.15}
+
+.employee{background:#fff;border:3px solid var(--c);border-left:10px solid var(--c);border-radius:14px;padding:12px 18px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 2px 8px #0001}
+.name{font-size:27px;font-weight:800;line-height:1.2;color:var(--c,#1d1f23)}
+.role{font-size:22px;line-height:1.3;margin-top:7px;color:#333}
+.sheet{background:#f4faf4;border-style:dashed;border-left-width:3px}
+.sheet .name{font-size:24px}.sheet .role{font-size:19px}
+.external{background:#e8e8e8;border:3px dashed #8d8d8d;box-shadow:none}.external .name{color:#555}.external .role{color:#666}
+.leader{border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 2px 8px #0002}
+.leader .name{font-size:36px}.leader .role{font-size:24px;margin-top:5px}
+.owner{background:#fff;border:4px solid #263238}.owner .name,.owner .role{color:#263238}
+.cos{background:#263238;color:#fff;border:4px solid #263238}.cos .name,.cos .role{color:#fff}
+.panel{background:#fff;border-radius:18px;padding:24px 28px;box-shadow:0 2px 8px #0002}
+.titlecard h1{font-size:40px;line-height:1.15;margin:0 0 12px}
+.back{color:#1565c0;font-size:21px;font-weight:600;text-decoration:underline;cursor:pointer}
+.help{font-size:19px;margin-top:10px}.help a{color:#1565c0}
+.rowlegend{gap:36px;margin-top:22px;font-size:22px;font-weight:600}.rowlegend div{display:flex;align-items:center;gap:12px}
+.deptlegend{margin-top:16px;gap:10px}.deptlegend i{font-size:19px;font-weight:600;padding:6px 12px}
+.rightpanel{display:flex;flex-direction:column;gap:20px}
+.rules{background:#fff;border-radius:18px;padding:22px 28px;box-shadow:0 2px 8px #0002}
+.rules p{font-size:24px;margin:8px 0 0;line-height:1.35}
+.audit{margin:0;display:flex;flex-direction:column;justify-content:center;padding:24px 30px;transform:none}
+.audit .name{color:#6d4c00;font-size:24px;margin-bottom:10px}
+.audittext{font-size:30px;font-weight:700;line-height:1.3;color:#3e3500}
+.onlyrules{flex:1;display:flex;flex-direction:column;justify-content:center}
+.rules .rulehelp{font-size:21px;color:#666;margin-top:18px}
+#wires{position:absolute;left:0;top:0;z-index:1;pointer-events:none;overflow:visible}
+.elabel{position:absolute;z-index:3;transform:translate(-50%,-50%);background:#f7f7f8;color:#37474f;font-size:19px;font-weight:700;line-height:1.2;padding:4px 8px;border-radius:7px;text-align:center;white-space:nowrap;pointer-events:none}
+</style></head><body>
+<div id="vp"><div id="root" style="--w:3754px;--h:1962px"><div class="abs dept" style="left:50px;top:510px;width:690px;height:1282px;border-color:#2e7d32;background-color:#2e7d3212;--c:#2e7d32;"><div class="depthead"><span>1. Sales Ops (ScaleDaycares)</span></div></div><div class="abs dept" style="left:776px;top:510px;width:530px;height:1282px;border-color:#e65100;background-color:#e6510012;--c:#e65100;"><div class="depthead"><span>2. Call Confirmations &amp; Closing</span></div></div><div class="abs dept" style="left:1342px;top:510px;width:530px;height:1282px;border-color:#00838f;background-color:#00838f12;--c:#00838f;"><div class="depthead"><span>3. Clients &amp; Inbox</span></div></div><div class="abs dept" style="left:1908px;top:510px;width:1230px;height:1282px;border-color:#6a1b9a;background-color:#6a1b9a12;--c:#6a1b9a;"><div class="depthead"><span>4. Money &amp; Tax</span></div></div><div class="abs dept" style="left:3174px;top:510px;width:530px;height:1282px;border-color:#1565c0;background-color:#1565c012;--c:#1565c0;"><div class="depthead"><span>5. Growth &amp; Projects</span></div></div><svg id="wires" width="3754" height="1962" viewBox="0 0 3754 1962" aria-hidden="true"><defs><marker id="sr" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="17" refY="9" orient="auto"><path d="M0,1L18,9L0,17z" fill="#37474f"/></marker><marker id="wd" markerUnits="userSpaceOnUse" markerWidth="17" markerHeight="17" refX="16" refY="8.5" orient="auto"><path d="M0,1L17,8.5L0,16z" fill="#455a64"/></marker></defs><path d="M710,692.0 L710,1190.0 L542,1190.0" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9"/><path d="M542,692.0 L710,692.0" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9"/><path d="M542,858.0 L710,858.0" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9"/><path d="M542,1024.0 L710,1024.0" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9"/><path d="M1041.0,771 L1041.0,916" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9" marker-end="url(#wd)"/><path d="M2306,703.5 L2498,703.5" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9" marker-end="url(#wd)"/><path d="M2804.0,781 L2804.0,836" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9"/><path d="M2119.6666666666665,836 L2926.333333333333,836" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9"/><path d="M2119.6666666666665,836 L2119.6666666666665,986" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9" marker-end="url(#wd)"/><path d="M2523.0,836 L2523.0,986" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9" marker-end="url(#wd)"/><path d="M2926.333333333333,836 L2926.333333333333,986" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9" marker-end="url(#wd)"/><path d="M2926.333333333333,1136 L2926.333333333333,1366" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9" marker-end="url(#wd)"/><path d="M2321.333333333333,1366 L2321.333333333333,1301" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9"/><path d="M2119.6666666666665,1301 L2523.0,1301" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9"/><path d="M2119.6666666666665,1301 L2119.6666666666665,1136" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9" marker-end="url(#wd)"/><path d="M2523.0,1301 L2523.0,1136" fill="none" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="12 9" marker-end="url(#wd)"/><path d="M1877.0,160 L1877.0,225" fill="none" stroke="#37474f" stroke-width="4" stroke-linejoin="round" marker-end="url(#sr)"/><path d="M1877.0,360 L1877.0,430" fill="none" stroke="#37474f" stroke-width="4" stroke-linejoin="round"/><path d="M395.0,430 L3439.0,430" fill="none" stroke="#37474f" stroke-width="4" stroke-linejoin="round"/><path d="M395.0,430 L395.0,510" fill="none" stroke="#37474f" stroke-width="4" stroke-linejoin="round" marker-end="url(#sr)"/><path d="M1041.0,430 L1041.0,510" fill="none" stroke="#37474f" stroke-width="4" stroke-linejoin="round" marker-end="url(#sr)"/><path d="M1607.0,430 L1607.0,510" fill="none" stroke="#37474f" stroke-width="4" stroke-linejoin="round" marker-end="url(#sr)"/><path d="M2523.0,430 L2523.0,510" fill="none" stroke="#37474f" stroke-width="4" stroke-linejoin="round" marker-end="url(#sr)"/><path d="M3439.0,430 L3439.0,510" fill="none" stroke="#37474f" stroke-width="4" stroke-linejoin="round" marker-end="url(#sr)"/></svg><div class="abs employee " style="left:78px;top:626px;width:464px;height:132px;--c:#2e7d32;"><div class="name">Admin (EOD/Pipeline)</div><div class="role">Daily EOD doc, Rep#1 on the Close Rate Tracker, pipeline.</div></div><div class="abs employee " style="left:78px;top:792px;width:464px;height:132px;--c:#2e7d32;"><div class="name">Close Sync</div><div class="role">Keeps Rep#1 close numbers in sync with the Closed tab.</div></div><div class="abs employee " style="left:78px;top:958px;width:464px;height:132px;--c:#2e7d32;"><div class="name">Onboarding Tracker</div><div class="role">Keeps the Onboarding tab current.</div></div><div class="abs employee sheet" style="left:78px;top:1124px;width:464px;height:132px;--c:#2e7d32;"><div class="name">Close Rate Tracker sheet</div><div class="role">Shared by Admin, Close Sync and Onboarding Tracker</div></div><div class="abs employee " style="left:78px;top:1290px;width:634px;height:132px;--c:#2e7d32;"><div class="name">GHL Tager (No Show/Call Queue)</div><div class="role">Tags no-shows and call queue in GoHighLevel.</div></div><div class="abs employee " style="left:78px;top:1456px;width:634px;height:132px;--c:#2e7d32;"><div class="name">Follow-Up Reminder</div><div class="role">Weekly reminder of warm Follow-Up Pending leads.</div></div><div class="abs employee " style="left:78px;top:1622px;width:634px;height:132px;--c:#2e7d32;"><div class="name">Sales Stack</div><div class="role">The sales tools and tech stack.</div></div><div class="abs employee " style="left:804px;top:626px;width:474px;height:145px;--c:#e65100;"><div class="name">Two-Call Prep</div><div class="role">Preps second-call closes and the night-before note.</div></div><div class="abs employee " style="left:804px;top:916px;width:474px;height:145px;--c:#e65100;"><div class="name">Confirmations</div><div class="role">Sends two-call confirmation emails.</div></div><div class="abs employee " style="left:804px;top:1111px;width:474px;height:145px;--c:#e65100;"><div class="name">Test Confirmer (beta)</div><div class="role">Confirms regular calls by text.</div></div><div class="abs employee " style="left:1370px;top:626px;width:474px;height:150px;--c:#00838f;"><div class="name">Client Onboarding</div><div class="role">Onboards new clients end to end.</div></div><div class="abs employee " style="left:1370px;top:816px;width:474px;height:150px;--c:#00838f;"><div class="name">Monthly Invoicing</div><div class="role">Monthly invoice to Sam.</div></div><div class="abs employee " style="left:1370px;top:1006px;width:474px;height:150px;--c:#00838f;"><div class="name">Inbox Sweeper</div><div class="role">Nightly sweep of the ScaleDaycares inbox, stars emails that need a reply.</div></div><div class="abs employee " style="left:1370px;top:1196px;width:474px;height:150px;--c:#00838f;"><div class="name">New Year Emails</div><div class="role">Holiday prospect campaign.</div></div><div class="abs employee " style="left:3202px;top:626px;width:474px;height:150px;--c:#1565c0;"><div class="name">Content Chief</div><div class="role">Content.</div></div><div class="abs employee " style="left:3202px;top:816px;width:474px;height:150px;--c:#1565c0;"><div class="name">Venture Validation Analyst</div><div class="role">Tests new business ideas.</div></div><div class="abs employee " style="left:3202px;top:1006px;width:474px;height:150px;--c:#1565c0;"><div class="name">Wireframe Builder</div><div class="role">Visual boards (Figma and the web board).</div></div><div class="abs employee " style="left:3202px;top:1196px;width:474px;height:150px;--c:#1565c0;"><div class="name">Usage Consultant (temporary)</div><div class="role">Cuts workforce usage.</div></div><div class="abs employee " style="left:1936px;top:626px;width:370px;height:155px;--c:#6a1b9a;"><div class="name">P&amp;L</div><div class="role">Monthly profit and loss dashboard, business and personal.</div></div><div class="abs employee " style="left:2498px;top:626px;width:612px;height:155px;--c:#6a1b9a;"><div class="name">Cash Flow &amp; Credit Cards</div><div class="role">Month-end plan, card due dates, salary sizing, Wise top-ups.</div></div><div class="abs employee " style="left:1936.0px;top:986px;width:367.3333333333333px;height:150px;--c:#6a1b9a;"><div class="name">Wise</div><div class="role">Runs Wise transfers (Wise to RBC corporate only).</div></div><div class="abs employee " style="left:2339.3333333333335px;top:986px;width:367.3333333333333px;height:150px;--c:#6a1b9a;"><div class="name">RBC</div><div class="role">Pays taxes, salary and bills from RBC.</div></div><div class="abs employee " style="left:2742.6666666666665px;top:986px;width:367.3333333333333px;height:150px;--c:#6a1b9a;"><div class="name">Sansar</div><div class="role">Accounting and tax, works with accountant Joshua.</div></div><div class="abs employee " style="left:2061.333333333333px;top:1366px;width:520px;height:150px;--c:#6a1b9a;"><div class="name">Family Fund</div><div class="role">Monthly Western Union payment to Colombia.</div></div><div class="abs employee external" style="left:2742.6666666666665px;top:1366px;width:367.3333333333333px;height:150px;--c:#9e9e9e;"><div class="name">Joshua (outside accountant)</div><div class="role">Outside contact</div></div><div class="abs box sticky audit" style="left:1936px;top:1554px;width:1174px;height:210px;"><div class="name">Money audit</div><div class="audittext">Chief of Staff audits money moves on the 9th, 13th, 21st, 27th and 29th</div></div><div class="abs leader owner" style="left:1577.0px;top:35px;width:600px;height:125px;"><div class="name">Daniel Salinas</div><div class="role">Owner</div></div><div class="abs leader cos" style="left:1517.0px;top:225px;width:720px;height:135px;"><div class="name">Chief of Staff · Coordinator</div><div class="role">CEO of the workforce</div></div><div class="abs panel titlecard" style="left:50px;top:35px;width:1377.0px;height:335px;"><h1>Daniel&#x27;s Grok Workforce - Org Chart</h1><a class="back" href="index.html">← Back to Follow-Up Sequences Roadmap</a><div class="muted help">Text version: <a href="org-chart.md">org-chart.md</a> · Drag to move · Pinch or scroll to zoom · ⤢ fits the whole board.</div><div class="legend rowlegend"><div><svg width="62" height="18"><path d="M2 9H49" stroke="#37474f" stroke-width="4"/><path d="M47 2L61 9L47 16Z" fill="#37474f"/></svg>Solid = reports to CoS</div><div><svg width="62" height="18"><path d="M2 9H49" stroke="#455a64" stroke-width="3.5" stroke-dasharray="10 7"/><path d="M47 2L61 9L47 16Z" fill="#455a64"/></svg>Dashed = works with</div></div><div class="legend deptlegend"><i style="border-color:#2e7d32;background:#2e7d3218;color:#2e7d32">Sales Ops (ScaleDaycares)</i><i style="border-color:#e65100;background:#e6510018;color:#e65100">Call Confirmations &amp; Closing</i><i style="border-color:#00838f;background:#00838f18;color:#00838f">Clients &amp; Inbox</i><i style="border-color:#6a1b9a;background:#6a1b9a18;color:#6a1b9a">Money &amp; Tax</i><i style="border-color:#1565c0;background:#1565c018;color:#1565c0">Growth &amp; Projects</i><i style="border:2px dashed #9e9e9e;background:#eeeeee;color:#666">Outside contact</i></div></div><div class="abs panelfree rightpanel" style="left:2327.0px;top:110px;width:1377.0px;height:240px;"><div class="panel rules onlyrules"><div class="name">Chain of command</div><p>Every employee reports ONLY to Chief of Staff, and only Chief of Staff talks to Daniel.</p><p class="rulehelp">Chief of Staff connects to each department below. Every employee in a department reports to Chief of Staff.</p></div></div><div class="elabel" style="left:626.0px;top:664.0px;">shared sheet</div><div class="elabel" style="left:626.0px;top:830.0px;">shared sheet</div><div class="elabel" style="left:626.0px;top:996.0px;">shared sheet</div><div class="elabel" style="left:1041.0px;top:843.5px;">confirmation hand-off</div><div class="elabel" style="left:2402.0px;top:673.5px;">shares bank data</div><div class="elabel" style="left:2119.6666666666665px;top:911.0px;">top-up amount</div><div class="elabel" style="left:2523.0px;top:911.0px;">pay cards and salary</div><div class="elabel" style="left:2926.333333333333px;top:911.0px;">payroll numbers</div><div class="elabel" style="left:2926.333333333333px;top:1251.0px;width:350px;white-space:normal;">via email, drafted for Daniel</div><div class="elabel" style="left:2119.6666666666665px;top:1251.0px;">funding</div><div class="elabel" style="left:2523.0px;top:1251.0px;">funding</div></div></div>
+<div id="tools"><button id="zo" aria-label="Zoom out">−</button><button id="zi" aria-label="Zoom in">+</button><button id="fit" aria-label="Fit to screen">⤢ Fit</button></div>
+<details id="pt"><summary>Plain-text version</summary><pre style="white-space:pre-wrap"># Daniel&#x27;s Grok Workforce - Org Chart
+
+Every employee reports ONLY to Chief of Staff, and only Chief of Staff talks to Daniel.
+
+## Reporting lines (solid)
+
+- Daniel Salinas (Owner)
+  - Chief of Staff · Coordinator (CEO of the workforce)
+    - Sales Ops (ScaleDaycares)
+      - **Admin (EOD/Pipeline)**: Daily EOD doc, Rep#1 on the Close Rate Tracker, pipeline.
+      - **Close Sync**: Keeps Rep#1 close numbers in sync with the Closed tab.
+      - **Onboarding Tracker**: Keeps the Onboarding tab current.
+      - **GHL Tager (No Show/Call Queue)**: Tags no-shows and call queue in GoHighLevel.
+      - **Follow-Up Reminder**: Weekly reminder of warm Follow-Up Pending leads.
+      - **Sales Stack**: The sales tools and tech stack.
+    - Call Confirmations &amp; Closing
+      - **Confirmations**: Sends two-call confirmation emails.
+      - **Test Confirmer (beta)**: Confirms regular calls by text.
+      - **Two-Call Prep**: Preps second-call closes and the night-before note.
+    - Clients &amp; Inbox
+      - **Client Onboarding**: Onboards new clients end to end.
+      - **Monthly Invoicing**: Monthly invoice to Sam.
+      - **Inbox Sweeper**: Nightly sweep of the ScaleDaycares inbox, stars emails that need a reply.
+      - **New Year Emails**: Holiday prospect campaign.
+    - Money &amp; Tax
+      - **Cash Flow &amp; Credit Cards**: Month-end plan, card due dates, salary sizing, Wise top-ups.
+      - **P&amp;L**: Monthly profit and loss dashboard, business and personal.
+      - **Wise**: Runs Wise transfers (Wise to RBC corporate only).
+      - **RBC**: Pays taxes, salary and bills from RBC.
+      - **Sansar**: Accounting and tax, works with accountant Joshua.
+      - **Family Fund**: Monthly Western Union payment to Colombia.
+    - Growth &amp; Projects
+      - **Content Chief**: Content.
+      - **Venture Validation Analyst**: Tests new business ideas.
+      - **Wireframe Builder**: Visual boards (Figma and the web board).
+      - **Usage Consultant (temporary)**: Cuts workforce usage.
+
+## Outside contact
+
+- Joshua (outside accountant)
+
+## Working relationships (dashed)
+
+- Cash Flow &amp; Credit Cards → Wise: top-up amount
+- Cash Flow &amp; Credit Cards → RBC: pay cards and salary
+- Cash Flow &amp; Credit Cards → Sansar: payroll numbers
+- Sansar → Joshua (outside accountant): via email, drafted for Daniel
+- P&amp;L → Cash Flow &amp; Credit Cards: shares bank data
+- Family Fund → Wise: funding
+- Family Fund → RBC: funding
+- Two-Call Prep → Confirmations: confirmation hand-off
+- Admin (EOD/Pipeline) → Close Rate Tracker sheet: shared sheet
+- Close Sync → Close Rate Tracker sheet: shared sheet
+- Onboarding Tracker → Close Rate Tracker sheet: shared sheet
+
+Admin (EOD/Pipeline), Close Sync and Onboarding Tracker share the Close Rate Tracker sheet.
+
+## Note
+
+Chief of Staff audits money moves on the 9th, 13th, 21st, 27th and 29th.
+
+## Legend
+
+- Solid = reports to CoS (the top solid line connects Daniel to Chief of Staff).
+- Dashed = works with.
+- Outside contact: grey, dashed border.
+- Green: Sales Ops (ScaleDaycares)
+- Orange: Call Confirmations &amp; Closing
+- Teal: Clients &amp; Inbox
+- Purple: Money &amp; Tax
+- Blue: Growth &amp; Projects
+
+Back to the roadmap: index.html
+</pre></details><script>document.addEventListener('pointerdown',e=>{if(e.target.closest&&e.target.closest('a'))e.stopPropagation()},true);(()=>{const vp=document.getElementById('vp'),b=document.getElementById('root');let s=1,x=0,y=0;const P=new Map();let last=null;
+const ap=()=>{b.style.transform=`translate(${x}px,${y}px) scale(${s})`};const cl=v=>Math.min(3,Math.max(.05,v));
+const zoomAt=(cx,cy,f)=>{const n=cl(s*f);x=cx-(cx-x)*n/s;y=cy-(cy-y)*n/s;s=n;ap()};
+const fit=()=>{const w=b.scrollWidth,h=b.scrollHeight,W=vp.clientWidth,H=vp.clientHeight;s=Math.min(W/w,H/h);x=(W-w*s)/2;y=(H-h*s)/2;ap()};
+const st=()=>{const p=[...P.values()];if(p.length===1)last={x:p[0].x,y:p[0].y};else if(p.length>=2)last={x:(p[0].x+p[1].x)/2,y:(p[0].y+p[1].y)/2,d:Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y)};else last=null};
+vp.addEventListener('pointerdown',e=>{vp.setPointerCapture(e.pointerId);P.set(e.pointerId,{x:e.clientX,y:e.clientY});vp.classList.add('drag');st()});
+vp.addEventListener('pointermove',e=>{if(!P.has(e.pointerId))return;P.set(e.pointerId,{x:e.clientX,y:e.clientY});const p=[...P.values()];
+if(p.length===1){x+=p[0].x-last.x;y+=p[0].y-last.y;ap();last={x:p[0].x,y:p[0].y}}else{const cx=(p[0].x+p[1].x)/2,cy=(p[0].y+p[1].y)/2,d=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);x+=cx-last.x;y+=cy-last.y;zoomAt(cx,cy,d/last.d);last={x:cx,y:cy,d}}});
+const up=e=>{P.delete(e.pointerId);if(!P.size)vp.classList.remove('drag');st()};['pointerup','pointercancel'].forEach(t=>vp.addEventListener(t,up));
+vp.addEventListener('wheel',e=>{e.preventDefault();if(e.ctrlKey||e.deltaMode===0&&!e.deltaX&&Math.abs(e.deltaY)>=50||e.deltaMode===1)zoomAt(e.clientX,e.clientY,Math.exp(-e.deltaY*(e.ctrlKey?.01:.0015)));else{x-=e.deltaX;y-=e.deltaY;ap()}},{passive:false});
+['gesturestart','gesturechange'].forEach(t=>document.addEventListener(t,e=>e.preventDefault()));
+const c=()=>[vp.clientWidth/2,vp.clientHeight/2];document.getElementById('zi').onclick=()=>zoomAt(...c(),1.3);document.getElementById('zo').onclick=()=>zoomAt(...c(),1/1.3);document.getElementById('fit').onclick=fit;
+addEventListener('resize',fit);fit()})();</script></body></html>
