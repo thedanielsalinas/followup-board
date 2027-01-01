@@ -11,8 +11,6 @@ Every employee reports ONLY to Chief of Staff, and only Chief of Staff talks to 
       - **Close Sync**: Keeps Rep#1 close numbers in sync with the Closed tab.
       - **Onboarding Tracker**: Keeps the Onboarding tab current.
       - **GHL Tager (No Show/Call Queue)**: Tags no-shows and call queue in GoHighLevel.
-      - **Follow-Up Reminder**: Weekly reminder of warm Follow-Up Pending leads.
-      - **Sales Stack**: The sales tools and tech stack.
     - Call Confirmations & Closing
       - **Confirmations**: Sends two-call confirmation emails.
       - **Test Confirmer (beta)**: Confirms regular calls by text.
@@ -21,7 +19,6 @@ Every employee reports ONLY to Chief of Staff, and only Chief of Staff talks to 
       - **Client Onboarding**: Onboards new clients end to end.
       - **Monthly Invoicing**: Monthly invoice to Sam.
       - **Inbox Sweeper**: Nightly sweep of the ScaleDaycares inbox, stars emails that need a reply.
-      - **New Year Emails**: Holiday prospect campaign.
     - Money & Tax
       - **Cash Flow & Credit Cards**: Month-end plan, card due dates, salary sizing, Wise top-ups.
       - **P&L**: Monthly profit and loss dashboard, business and personal.
@@ -29,11 +26,6 @@ Every employee reports ONLY to Chief of Staff, and only Chief of Staff talks to 
       - **RBC**: Pays taxes, salary and bills from RBC.
       - **Sansar**: Accounting and tax, works with accountant Joshua.
       - **Family Fund**: Monthly Western Union payment to Colombia.
-    - Growth & Projects
-      - **Content Chief**: Content.
-      - **Venture Validation Analyst**: Tests new business ideas.
-      - **Wireframe Builder**: Visual boards (Figma and the web board).
-      - **Usage Consultant (temporary)**: Cuts workforce usage.
 
 ## Outside contact
 
@@ -68,6 +60,15 @@ Chief of Staff audits money moves on the 9th, 13th, 21st, 27th and 29th.
 - Orange: Call Confirmations & Closing
 - Teal: Clients & Inbox
 - Purple: Money & Tax
-- Blue: Growth & Projects
 
 Back to the roadmap: index.html
+
+## Off rotation (on call only)
+
+- Follow-Up Reminder
+- Sales Stack
+- New Year Emails
+- Content Chief
+- Venture Validation Analyst
+- Wireframe Builder
+- Usage Consultant (temporary)
